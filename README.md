@@ -9,22 +9,21 @@ I wanted a quick, hands-on project that solved a real-world problem. Managing st
 What Can It Actually Do?
 It handles the two most important parts of your business: People and Products.
 
-Staff & Payroll (Option 1)
+Staff & Payroll #(Option 1)
 
 The Roster: View a clean table of everyone working for you.
 Hiring/Firing: Easily add new employees or remove old ones. (It’s quick, but don't forget the exit interview!)
-Pay Raises: Update salaries instantly when someone deserves a bump.
-Quick Lookup: Find a specific staff member using their Employee ID.
+Pay Raises: Immediately update salaries when an employee merits a raise. 
+Fast Lookup: Using their Employee ID or Name, locate a specific employee.
 
-Inventory & Stocking (Option 2)
-
-New Arrivals: Quickly log new products with their quantity and price.
-What's On Hand?: See a complete, itemized list of all your stock.
-Price Adjustments: Update prices or correct a typo in the item name/quantity.
-Out of Stock: Remove items you've discontinued.
+Inventory and Stocking #(Option 2)
+New Arrivals: swiftly record new items together with their cost and quantity. 
+What's Available for purchase?   View a comprehensive, itemized inventory of everything you have. 
+Price Modifications: Adjust prices or fix a typo in the amount or item name. 
+Out of Stock: Get rid of things you've stopped carrying.
 Search: Find products lightning-fast by Item Code or Name.
 
-The Cash Register (Option 3)
+The Cash Register #(Option 3)
 
 Real Sales: Process a mock sale, complete with total cost.
 Smart Stock: The system automatically reduces the count after a sale. No more forgetting to update the sheet!
